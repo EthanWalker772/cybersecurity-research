@@ -14,7 +14,7 @@ CTF and lab environments.
 ## Certifications
 
 - CISSP
-<img width="1186" height="924" alt="image" src="https://github.com/user-attachments/assets/50111554-35b1-4d6f-a440-006b1d3cdfbb" />
+<img width="1196" height="925" alt="image" src="https://github.com/user-attachments/assets/6be98232-f327-4492-a8fb-45d483331bb5" />
 
 
 
